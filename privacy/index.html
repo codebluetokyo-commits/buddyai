@@ -33,8 +33,8 @@
 <!-- ═══════════ 日本語版 ═══════════ -->
 <div class="ja" id="ja">
   <h1>プライバシーポリシー</h1>
-  <p><strong>Buddy AI Navigator</strong>（略称 Buddy AI、旧称 Knowledge Navigator。以下「本アプリ」）は、乾坤（けんこん。代表 河地伸浩。以下「当方」）が提供するAIパーソナルアシスタントアプリです。本ポリシーは、本アプリにおける個人情報の取り扱いについて説明します。</p>
-  <p><strong>最終更新日：2026年11月4日</strong></p>
+  <p><strong>Buddy AI Navigator</strong>（略称 Buddy AI、旧称 Knowledge Navigator。以下「本アプリ」）は、乾坤（けんこん。代表 河地伸浩。以下「当方」）が提供するAIパーソナルアシスタントアプリです（iPhone 版と Android 版があります）。本ポリシーは、本アプリにおける個人情報の取り扱いについて説明します。</p>
+  <p><strong>最終更新日：2026年11月29日</strong></p>
 
   <div class="highlight">
     当方は、収集した情報をサービス提供の目的にのみ使用します。広告配信には利用せず、第三者への販売も行いません。
@@ -70,13 +70,13 @@
     <tr><td>位置情報（GPS）</td><td>天気情報・周辺情報の取得、調べ物の際の地域の特定</td><td>使用時のみ</td></tr>
     <tr><td>マイク</td><td>音声入力の認識、議事録のための文字起こし</td><td>使用時のみ</td></tr>
     <tr><td>カレンダー</td><td>予定の表示・追加</td><td>明示的な許可後</td></tr>
-    <tr><td>リマインダー</td><td>リマインダーの追加</td><td>明示的な許可後</td></tr>
+    <tr><td>リマインダー</td><td>リマインダーの追加（iPhone 版。Android 版では、リマインダーをカレンダーの予定として追加します）</td><td>明示的な許可後</td></tr>
     <tr><td>写真・カメラ</td><td>画像の解析・翻訳・レシートの読み取り。設定でオンにした場合は、写真アプリの「レシート」アルバムに追加された新しい写真を、アプリを開いたときに確認します（読み取るかどうかはその都度お聞きします）</td><td>使用時のみ（「レシート」アルバムの確認は、設定でオンにした場合のみ）</td></tr>
     <tr><td>連絡先</td><td>名刺から読み取った名前・電話番号などを入れた「新しい連絡先」の画面を開くため。保存するかどうかは、その画面でお客様が決めます。本アプリが連絡先の一覧を読み取ることはありません</td><td>通常は許可を求めません（画面を開けない場合のみ、許可をお願いします）</td></tr>
-    <tr><td>通知</td><td>学習の時間や、予約・チケットの受付開始など、お客様が設定した時刻のお知らせ（端末の中で予約します）。マイボード（1-6）の更新や新しい予定のお知らせは、当方のサーバーから Apple のプッシュ通知の仕組みで送ります。そのために、通知の宛先を表す識別子（デバイストークン）を当方のサーバーに保存します</td><td>明示的な許可後</td></tr>
+    <tr><td>通知</td><td>学習の時間や、予約・チケットの受付開始など、お客様が設定した時刻のお知らせ（端末の中で予約します）。マイボード（1-6）の更新や新しい予定のお知らせは、当方のサーバーから Apple のプッシュ通知の仕組みで送ります（iPhone 版のみ）。そのために、通知の宛先を表す識別子（デバイストークン）を当方のサーバーに保存します。Android 版では、サーバーからのお知らせは送らず、デバイストークンも保存しません</td><td>明示的な許可後</td></tr>
   </table>
-  <p>いずれもiOSの許可ダイアログでお客様が同意した場合にのみ利用します。許可しない場合、該当機能のみが使用できなくなります。</p>
-  <p>音声入力と議事録の文字起こしには、iOS標準の音声認識機能（Apple Inc.）を使用します。議事録の機能では、より正確に文字に起こすため、録音中の音声を約50秒ごとの区切りに分けて当方のサーバー経由で文字起こしサービス（OpenAI, L.L.C.）に送信します。話し声のない区切りは送信しません。送信した音声は、文字に起こしたあと端末から削除し、当方のサーバーにも保存しません。文字起こしサービスが利用できない場合は、iOS標準の音声認識で起こした文字を使います。</p>
+  <p>いずれも端末（iOS または Android）の許可ダイアログでお客様が同意した場合にのみ利用します。許可しない場合、該当機能のみが使用できなくなります。</p>
+  <p>音声入力と議事録の文字起こしには、端末に備わっている音声認識機能を使用します（iPhone 版は Apple Inc.、Android 版は通常 Google LLC が提供するもの）。議事録の機能では、より正確に文字に起こすため、録音中の音声を約50秒ごとの区切りに分けて当方のサーバー経由で文字起こしサービス（OpenAI, L.L.C.）に送信します。話し声のない区切りは送信しません。送信した音声は、文字に起こしたあと端末から削除し、当方のサーバーにも保存しません。文字起こしサービスが利用できない場合は、端末の音声認識で起こした文字を使います。</p>
   <p>カレンダーについては、予定をふまえた応答を生成するため、<strong>直近の予定（予定名・日時・場所）をAIサービスに送信します。</strong>送信するのは直近数日分のみです。カレンダーから読み取った予定を単独のデータとして当方のデータベースに保存することはありませんが、AIとの会話に含まれた場合は、会話履歴の一部として端末内に保存されるほか、会話の記憶（1-4）として保存されることがあります。カレンダーへのアクセスを許可しない場合、この機能は動作しませんが、他の機能は通常どおりご利用いただけます。</p>
 
   <h3>1-4. 会話の記憶</h3>
@@ -109,7 +109,8 @@
     <tr><td>Neon, Inc.</td><td>データベースの提供</td><td>匿名デバイス識別子、会話の記憶、利用状況、購読状態</td></tr>
     <tr><td>Render Services, Inc.</td><td>APIサーバーの稼働</td><td>通信内容（処理のための経由）</td></tr>
     <tr><td>RevenueCat, Inc.</td><td>サブスクリプション状態の管理</td><td>匿名デバイス識別子、購入情報</td></tr>
-    <tr><td>Apple Inc.</td><td>課金処理、プッシュ通知の配信</td><td>App Storeの決済に必要な情報（当方は決済情報を取得しません）、通知の宛先と通知の文</td></tr>
+    <tr><td>Apple Inc.</td><td>課金処理、プッシュ通知の配信（iPhone 版）</td><td>App Storeの決済に必要な情報（当方は決済情報を取得しません）、通知の宛先と通知の文</td></tr>
+    <tr><td>Google LLC（Google Play、音声認識）</td><td>Android 版の配信、Android 版の音声入力の認識</td><td>アプリの配信に必要な情報、音声入力の音声（端末の音声認識機能が Google のサービスを使う場合）</td></tr>
     <tr><td>Open-Meteo</td><td>天気情報の取得</td><td>おおまかな位置情報</td></tr>
     <tr><td>OpenStreetMap Foundation（Nominatim）</td><td>位置情報から地名を調べる</td><td>緯度・経度</td></tr>
     <tr><td>Cloudflare, Inc.</td><td>お問い合わせフォームの受付と迷惑行為の防止</td><td>フォームの入力内容、IPアドレス</td></tr>
@@ -146,7 +147,7 @@
   </div>
 
   <h2>6. サブスクリプションについて</h2>
-  <p>本アプリの有料プラン「Buddy AI Premium」は自動更新サブスクリプションです。</p>
+  <p>本アプリの有料プラン「Buddy AI Premium」は自動更新サブスクリプションです。現在は iPhone 版でのみ提供しています（Android 版は準備中です。提供を始めるときは、本ポリシーを改定してお知らせします）。</p>
   <ul>
     <li>初回のご利用者様には1か月間の無料トライアルを提供します</li>
     <li>無料トライアル期間の終了後、解約されない限り自動的に更新され、月額980円（日本）が請求されます。他の国・地域の価格はApp Storeの表示に従います</li>
@@ -164,7 +165,7 @@
   <p>当方は、通信の暗号化（HTTPS）および適切なアクセス制御を実施しています。ただし、インターネットを介した通信および電子的保存において、絶対的な安全性を保証することはできません。</p>
 
   <h2>9. ポリシーの変更</h2>
-  <p>本ポリシーを変更する場合は、本ページにて告知します。重要な変更の場合は、アプリ内またはApp Storeのアップデート説明にてお知らせします。</p>
+  <p>本ポリシーを変更する場合は、本ページにて告知します。重要な変更の場合は、アプリ内、または App Store／Google Play のアップデート説明にてお知らせします。</p>
 
   <h2>10. お問い合わせ</h2>
   <p>本ポリシーに関するご質問、およびデータ削除のご依頼は、以下までご連絡ください。</p>
@@ -178,8 +179,8 @@
 <!-- ═══════════ English ═══════════ -->
 <div class="en" id="en">
   <h1>Privacy Policy</h1>
-  <p><strong>Buddy AI Navigator</strong> ("Buddy AI" for short; formerly Knowledge Navigator; the "App") is an AI personal assistant application provided by Kenkon, represented by Nobuhiro Kawachi ("we", "us"). This policy explains how the App handles personal information.</p>
-  <p><strong>Last Updated: November 4, 2026</strong></p>
+  <p><strong>Buddy AI Navigator</strong> ("Buddy AI" for short; formerly Knowledge Navigator; the "App") is an AI personal assistant application provided by Kenkon, represented by Nobuhiro Kawachi ("we", "us"). It is available for iPhone and Android. This policy explains how the App handles personal information.</p>
+  <p><strong>Last Updated: November 29, 2026</strong></p>
 
   <div class="highlight">
     We use collected information solely to provide the service. We do not use it for advertising, and we do not sell it to third parties.
@@ -215,13 +216,13 @@
     <tr><td>Location (GPS)</td><td>Weather and nearby information; identifying your area when you ask the App to look something up</td><td>Only while in use</td></tr>
     <tr><td>Microphone</td><td>Voice input recognition; transcription for meeting minutes</td><td>Only while in use</td></tr>
     <tr><td>Calendar</td><td>Viewing and adding events</td><td>After explicit consent</td></tr>
-    <tr><td>Reminders</td><td>Adding reminders</td><td>After explicit consent</td></tr>
+    <tr><td>Reminders</td><td>Adding reminders (iPhone version; on Android, reminders are added to your calendar as events)</td><td>After explicit consent</td></tr>
     <tr><td>Photos / Camera</td><td>Image analysis, translation, and receipt reading. If you turn it on in settings, the App checks for new photos added to the "レシート" (Receipts) album in the Photos app when you open the App, and asks you each time whether to read them</td><td>Only while in use (the Receipts album check runs only if you turn it on)</td></tr>
-    <tr><td>Contacts</td><td>To open the iOS "New Contact" screen pre-filled with the name, phone number, and other details read from a business card. You decide on that screen whether to save it. The App never reads your contact list</td><td>Usually not requested (requested only if the screen cannot otherwise be opened)</td></tr>
-    <tr><td>Notifications</td><td>Reminders at times you set, such as study sessions or when bookings or ticket sales open (scheduled on your device). Notices that a My Board item was updated or that a new event was found (see 1-6) are sent from our server through Apple's push notification service; for this we store a notification address (device token) on our server</td><td>After explicit consent</td></tr>
+    <tr><td>Contacts</td><td>To open the device's "New Contact" screen pre-filled with the name, phone number, and other details read from a business card. You decide on that screen whether to save it. The App never reads your contact list</td><td>Usually not requested (requested only if the screen cannot otherwise be opened)</td></tr>
+    <tr><td>Notifications</td><td>Reminders at times you set, such as study sessions or when bookings or ticket sales open (scheduled on your device). Notices that a My Board item was updated or that a new event was found (see 1-6) are sent from our server through Apple's push notification service (iPhone version only); for this we store a notification address (device token) on our server. The Android version does not receive notices from our server, and no device token is stored</td><td>After explicit consent</td></tr>
   </table>
-  <p>Each is used only after you grant permission through the iOS permission dialog. Declining disables only the corresponding feature.</p>
-  <p>Voice input and meeting-minute transcription use the speech recognition built into iOS (Apple Inc.). For more accurate meeting minutes, audio captured during recording is split into segments of about 50 seconds and sent through our server to a transcription service (OpenAI, L.L.C.). Segments without speech are not sent. After transcription, the audio is deleted from your device and is not stored on our server. If the transcription service is unavailable, the text produced by the iOS speech recognition is used instead.</p>
+  <p>Each is used only after you grant permission through the device's (iOS or Android) permission dialog. Declining disables only the corresponding feature.</p>
+  <p>Voice input and meeting-minute transcription use the speech recognition built into your device (provided by Apple Inc. on iPhone, and usually by Google LLC on Android). For more accurate meeting minutes, audio captured during recording is split into segments of about 50 seconds and sent through our server to a transcription service (OpenAI, L.L.C.). Segments without speech are not sent. After transcription, the audio is deleted from your device and is not stored on our server. If the transcription service is unavailable, the text produced by the device's speech recognition is used instead.</p>
   <p>For the calendar, in order to generate responses that take your schedule into account, <strong>upcoming events (title, date and time, location) are sent to the AI service.</strong> Only the next few days are sent. Events read from your calendar are not stored in our database as standalone data; however, if they appear in a conversation with the AI, they are kept on your device as part of your conversation history, and may be saved as Conversation Memory (see 1-4). If you decline calendar access, this feature will not work, but all other features remain available.</p>
 
   <h3>1-4. Conversation Memory</h3>
@@ -254,7 +255,8 @@
     <tr><td>Neon, Inc.</td><td>Database hosting</td><td>Anonymous device identifier, Conversation Memory, usage data, subscription status</td></tr>
     <tr><td>Render Services, Inc.</td><td>Running the API server</td><td>Request data in transit</td></tr>
     <tr><td>RevenueCat, Inc.</td><td>Managing subscription state</td><td>Anonymous device identifier, purchase information</td></tr>
-    <tr><td>Apple Inc.</td><td>Payment processing, delivering push notifications</td><td>Information required for App Store billing (we never receive payment details), notification address and notification text</td></tr>
+    <tr><td>Apple Inc.</td><td>Payment processing, delivering push notifications (iPhone version)</td><td>Information required for App Store billing (we never receive payment details), notification address and notification text</td></tr>
+    <tr><td>Google LLC (Google Play, speech recognition)</td><td>Distributing the Android version; recognizing voice input on Android</td><td>Information required to distribute the App; voice input audio (when the device's speech recognition uses Google's service)</td></tr>
     <tr><td>Open-Meteo</td><td>Weather information</td><td>Approximate location</td></tr>
     <tr><td>OpenStreetMap Foundation (Nominatim)</td><td>Looking up place names from location</td><td>Latitude and longitude</td></tr>
     <tr><td>Cloudflare, Inc.</td><td>Receiving contact-form messages and preventing abuse</td><td>Form contents, IP address</td></tr>
@@ -291,7 +293,7 @@
   </div>
 
   <h2>6. Subscriptions</h2>
-  <p>The paid plan, Buddy AI Premium, is an auto-renewable subscription.</p>
+  <p>The paid plan, Buddy AI Premium, is an auto-renewable subscription. It is currently offered only in the iPhone version (it is in preparation for Android; we will update this policy when it becomes available).</p>
   <ul>
     <li>New subscribers receive a one-month free trial</li>
     <li>After the free trial ends, the subscription renews automatically unless cancelled, at ¥980 per month in Japan. Prices in other regions are shown in the App Store</li>
@@ -309,7 +311,7 @@
   <p>We use encrypted transport (HTTPS) and appropriate access controls. However, no method of transmission over the internet or electronic storage can be guaranteed to be completely secure.</p>
 
   <h2>9. Changes to This Policy</h2>
-  <p>We will announce changes on this page. For significant changes, we will also provide notice in the App or in the App Store release notes.</p>
+  <p>We will announce changes on this page. For significant changes, we will also provide notice in the App or in the App Store / Google Play release notes.</p>
 
   <h2>10. Contact</h2>
   <p>For questions about this policy or to request data deletion, please contact:</p>
