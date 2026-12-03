@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://buddyai.kenkonworks.jp/sitemap.xml
