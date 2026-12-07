@@ -34,7 +34,7 @@
 <div class="ja" id="ja">
   <h1>プライバシーポリシー</h1>
   <p><strong>バディAI</strong>（英語名 Buddy AI。旧称 Buddy AI Navigator、Knowledge Navigator。以下「本アプリ」）は、乾坤（けんこん。代表 河地伸浩。以下「当方」）が提供するAIパーソナルアシスタントアプリです（iPhone 版と Android 版があります）。本ポリシーは、本アプリにおける個人情報の取り扱いについて説明します。</p>
-  <p><strong>最終更新日：2026年11月29日</strong></p>
+  <p><strong>最終更新日：2026年12月7日</strong></p>
 
   <div class="highlight">
     当方は、収集した情報をサービス提供の目的にのみ使用します。広告配信には利用せず、第三者への販売も行いません。
@@ -73,7 +73,7 @@
     <tr><td>リマインダー</td><td>リマインダーの追加（iPhone 版。Android 版では、リマインダーをカレンダーの予定として追加します）</td><td>明示的な許可後</td></tr>
     <tr><td>写真・カメラ</td><td>画像の解析・翻訳・レシートの読み取り。設定でオンにした場合は、写真アプリの「レシート」アルバムに追加された新しい写真を、アプリを開いたときに確認します（読み取るかどうかはその都度お聞きします）</td><td>使用時のみ（「レシート」アルバムの確認は、設定でオンにした場合のみ）</td></tr>
     <tr><td>連絡先</td><td>名刺から読み取った名前・電話番号などを入れた「新しい連絡先」の画面を開くため。保存するかどうかは、その画面でお客様が決めます。本アプリが連絡先の一覧を読み取ることはありません</td><td>通常は許可を求めません（画面を開けない場合のみ、許可をお願いします）</td></tr>
-    <tr><td>通知</td><td>学習の時間や、予約・チケットの受付開始など、お客様が設定した時刻のお知らせ（端末の中で予約します）。マイボード（1-6）の更新や新しい予定のお知らせは、当方のサーバーから Apple のプッシュ通知の仕組みで送ります（iPhone 版のみ）。そのために、通知の宛先を表す識別子（デバイストークン）を当方のサーバーに保存します。Android 版では、サーバーからのお知らせは送らず、デバイストークンも保存しません</td><td>明示的な許可後</td></tr>
+    <tr><td>通知</td><td>学習の時間や、予約・チケットの受付開始など、お客様が設定した時刻のお知らせ（端末の中で予約します）。マイボード（1-6）の更新や新しい予定のお知らせは、当方のサーバーから Apple のプッシュ通知の仕組みで送ります（iPhone 版のみ）。そのために、通知の宛先を表す識別子（デバイストークン）を当方のサーバーに保存します。家族の見守り（1-8）でご家族とつないだ場合は、ご家族からの知らせを、iPhone 版は Apple の仕組みで、Android 版は Google の Firebase Cloud Messaging で送ります。そのために、Android 版でもデバイストークンを当方のサーバーに保存します。家族とつないでいない Android 版では、サーバーからのお知らせは送らず、デバイストークンも保存しません</td><td>明示的な許可後</td></tr>
   </table>
   <p>いずれも端末（iOS または Android）の許可ダイアログでお客様が同意した場合にのみ利用します。許可しない場合、該当機能のみが使用できなくなります。</p>
   <p>音声入力と議事録の文字起こしには、端末に備わっている音声認識機能を使用します（iPhone 版は Apple Inc.、Android 版は通常 Google LLC が提供するもの）。議事録の機能では、より正確に文字に起こすため、録音中の音声を約50秒ごとの区切りに分けて当方のサーバー経由で文字起こしサービス（OpenAI, L.L.C.）に送信します。話し声のない区切りは送信しません。送信した音声は、文字に起こしたあと端末から削除し、当方のサーバーにも保存しません。文字起こしサービスが利用できない場合は、端末の音声認識で起こした文字を使います。</p>
@@ -92,9 +92,21 @@
   <h3>1-7. 詐欺・悪質商法の確認</h3>
   <p>「これ、大丈夫？」で確かめる文章・話した内容・画像は、判定のために AI サービスへ送信しますが、当方のサーバーには保存しません。</p>
 
+  <h3>1-8. 家族の見守り</h3>
+  <p>家族の見守りは、お客様（お子様の立場）と、親御さんのスマホのアプリ「たよりさん」をつなぎ、親御さんからの知らせを受け取り、こちらから伝言を送る機能です。つなぐのは、親御さんがたよりさんで6けたの番号を入れるか、QRコードを読んだときだけです。つないだ場合に限り、次の情報を当方のサーバーに保存します。</p>
+  <table>
+    <tr><th>情報の種類</th><th>目的</th></tr>
+    <tr><td>つなぐための番号と、お互いの呼び名</td><td>つながりを作る。番号は10分で使えなくなり、削除します</td></tr>
+    <tr><td>つながり（お互いの呼び名、親御さんが知らせることに同意した項目、知らせる人の順番）</td><td>知らせを、親御さんが決めた範囲で、決めた相手に届ける</td></tr>
+    <tr><td>家族の間の知らせと伝言（「困った」、注意の知らせ、伝言、既読の記録）</td><td>知らせと伝言を届け、画面に表示する</td></tr>
+    <tr><td>親御さんがたよりさんを最後に使った時刻、その日の調子（「元気」「ふつう」「疲れた」）、おでかけの予定、毎日の知らせの時刻</td><td>親御さんが知らせることに同意した場合に限り、「今日のようす」と毎日の知らせに使う</td></tr>
+    <tr><td>通知の宛先（デバイストークン）</td><td>知らせを届ける（1-3）</td></tr>
+  </table>
+  <p>親御さんとたよりさんとの会話の中身は、お客様には届かず、当方のサーバーにも保存しません。何を知らせるかは、親御さんがたよりさんで決めます。つながりは、どちらからでもやめられます。やめると、そのつながりの知らせと伝言も削除します。</p>
+
   <h2>2. 情報の保存場所</h2>
   <p>会話履歴、プロフィール、タスク、レシートの記録（日付・店名・金額など）とその写真は、<strong>お客様の端末内に保存されます。</strong>AIが応答を作るときやレシートを読み取るときに、必要な範囲をサーバー経由でAIサービスに送信しますが、当方のサーバーには保存しません。</p>
-  <p>当方のサーバーに保存するのは、匿名デバイス識別子、会話の記憶（1-4）、答えへの評価（1-5）、マイボード（1-6）、利用状況、購読状態です。名刺・書類・出品したい品物などの画像は、読み取りのためにAIサービスへ送信しますが、当方のサーバーには保存しません。これらは、<strong>シンガポールに所在するデータベース（Neon PostgreSQL）に保存されます。</strong>データは匿名デバイス識別子に紐づけて管理され、氏名やメールアドレスによる個人の特定は行いません。</p>
+  <p>当方のサーバーに保存するのは、匿名デバイス識別子、会話の記憶（1-4）、答えへの評価（1-5）、マイボード（1-6）、家族の見守り（1-8）の情報、利用状況、購読状態です。名刺・書類・出品したい品物などの画像は、読み取りのためにAIサービスへ送信しますが、当方のサーバーには保存しません。これらは、<strong>シンガポールに所在するデータベース（Neon PostgreSQL）に保存されます。</strong>データは匿名デバイス識別子に紐づけて管理され、氏名やメールアドレスによる個人の特定は行いません。</p>
   <div class="highlight">
     データが日本国外（シンガポール）に保存・移転されることに同意のうえ、本アプリをご利用ください。
   </div>
@@ -106,11 +118,12 @@
     <tr><td>Anthropic, PBC（Claude API）</td><td>AI応答の生成・翻訳・画像解析・Web検索（名刺・レシートの読み取り、商品の特定と相場の調査、発売日の調査、マイボードの調査、詐欺・悪質商法の確認を含む）</td><td>会話内容、プロフィール、会話の記憶、送信された画像、マイボードの設計図</td></tr>
     <tr><td>Google LLC（Cloud Vision API）</td><td>写真に写る商品・名所や文字の手がかりを得る（商品や名所の特定、出品の下ごしらえ）</td><td>送信された画像</td></tr>
     <tr><td>OpenAI, L.L.C.</td><td>議事録のための音声の文字起こし</td><td>録音中の音声（約50秒ごとの区切り）</td></tr>
-    <tr><td>Neon, Inc.</td><td>データベースの提供</td><td>匿名デバイス識別子、会話の記憶、利用状況、購読状態</td></tr>
+    <tr><td>Neon, Inc.</td><td>データベースの提供</td><td>匿名デバイス識別子、会話の記憶、家族の見守りの情報、利用状況、購読状態</td></tr>
     <tr><td>Render Services, Inc.</td><td>APIサーバーの稼働</td><td>通信内容（処理のための経由）</td></tr>
     <tr><td>RevenueCat, Inc.</td><td>サブスクリプション状態の管理</td><td>匿名デバイス識別子、購入情報</td></tr>
     <tr><td>Apple Inc.</td><td>課金処理、プッシュ通知の配信（iPhone 版）</td><td>App Storeの決済に必要な情報（当方は決済情報を取得しません）、通知の宛先と通知の文</td></tr>
     <tr><td>Google LLC（Google Play、音声認識）</td><td>Android 版の配信、Android 版の音声入力の認識</td><td>アプリの配信に必要な情報、音声入力の音声（端末の音声認識機能が Google のサービスを使う場合）</td></tr>
+    <tr><td>Google LLC（Firebase Cloud Messaging）</td><td>家族の見守りの知らせの配信（Android 版）</td><td>通知の宛先と通知の文</td></tr>
     <tr><td>Open-Meteo</td><td>天気情報の取得</td><td>おおまかな位置情報</td></tr>
     <tr><td>OpenStreetMap Foundation（Nominatim）</td><td>位置情報から地名を調べる</td><td>緯度・経度</td></tr>
     <tr><td>Cloudflare, Inc.</td><td>お問い合わせフォームの受付と迷惑行為の防止</td><td>フォームの入力内容、IPアドレス</td></tr>
@@ -126,6 +139,7 @@
     <li>お客様の明示的な同意がある場合</li>
     <li>法令に基づく開示が必要な場合</li>
     <li>サービス提供に必要な外部サービスへの送信（上記3参照）</li>
+    <li>家族の見守り（1-8）で、つながったご家族に知らせと伝言を届ける場合</li>
   </ul>
   <p>当方は、収集した情報を広告配信に利用せず、第三者に販売しません。</p>
 
@@ -138,6 +152,7 @@
     <tr><td>答えへの評価（1-5）</td><td>90日</td></tr>
     <tr><td>マイボードの値・まとめの記録（1-6）</td><td>400日（ボードを削除したときは、すぐに削除）</td></tr>
     <tr><td>マイボードの予定（1-6）</td><td>予定の日から60日（ボードを削除したときは、すぐに削除）</td></tr>
+    <tr><td>家族の間の知らせと伝言（1-8）</td><td>90日（つながりをやめたときは、すぐに削除）</td></tr>
   </table>
   <p>サーバーの動作記録（ログ）には、お客様の依頼内容やAIの回答の本文を記録しません。本サービスを終了する場合は、保存しているデータをすべて削除します。</p>
   <p><strong>本アプリを端末から削除しても、当方のサーバー上のデータはすぐには削除されません。</strong></p>
@@ -180,7 +195,7 @@
 <div class="en" id="en">
   <h1>Privacy Policy</h1>
   <p><strong>Buddy AI</strong> (バディAI in Japanese; formerly Buddy AI Navigator and Knowledge Navigator; the "App") is an AI personal assistant application provided by Kenkon, represented by Nobuhiro Kawachi ("we", "us"). It is available for iPhone and Android. This policy explains how the App handles personal information.</p>
-  <p><strong>Last Updated: November 29, 2026</strong></p>
+  <p><strong>Last Updated: December 7, 2026</strong></p>
 
   <div class="highlight">
     We use collected information solely to provide the service. We do not use it for advertising, and we do not sell it to third parties.
@@ -219,7 +234,7 @@
     <tr><td>Reminders</td><td>Adding reminders (iPhone version; on Android, reminders are added to your calendar as events)</td><td>After explicit consent</td></tr>
     <tr><td>Photos / Camera</td><td>Image analysis, translation, and receipt reading. If you turn it on in settings, the App checks for new photos added to the "レシート" (Receipts) album in the Photos app when you open the App, and asks you each time whether to read them</td><td>Only while in use (the Receipts album check runs only if you turn it on)</td></tr>
     <tr><td>Contacts</td><td>To open the device's "New Contact" screen pre-filled with the name, phone number, and other details read from a business card. You decide on that screen whether to save it. The App never reads your contact list</td><td>Usually not requested (requested only if the screen cannot otherwise be opened)</td></tr>
-    <tr><td>Notifications</td><td>Reminders at times you set, such as study sessions or when bookings or ticket sales open (scheduled on your device). Notices that a My Board item was updated or that a new event was found (see 1-6) are sent from our server through Apple's push notification service (iPhone version only); for this we store a notification address (device token) on our server. The Android version does not receive notices from our server, and no device token is stored</td><td>After explicit consent</td></tr>
+    <tr><td>Notifications</td><td>Reminders at times you set, such as study sessions or when bookings or ticket sales open (scheduled on your device). Notices that a My Board item was updated or that a new event was found (see 1-6) are sent from our server through Apple's push notification service (iPhone version only); for this we store a notification address (device token) on our server. If you connect with a family member through Family Watch (see 1-8), notices from your family are sent through Apple's service on iPhone and through Google's Firebase Cloud Messaging on Android; for this we also store a device token for the Android version. If the Android version is not connected with family, it does not receive notices from our server and no device token is stored</td><td>After explicit consent</td></tr>
   </table>
   <p>Each is used only after you grant permission through the device's (iOS or Android) permission dialog. Declining disables only the corresponding feature.</p>
   <p>Voice input and meeting-minute transcription use the speech recognition built into your device (provided by Apple Inc. on iPhone, and usually by Google LLC on Android). For more accurate meeting minutes, audio captured during recording is split into segments of about 50 seconds and sent through our server to a transcription service (OpenAI, L.L.C.). Segments without speech are not sent. After transcription, the audio is deleted from your device and is not stored on our server. If the transcription service is unavailable, the text produced by the device's speech recognition is used instead.</p>
@@ -238,9 +253,21 @@
   <h3>1-7. Checking for Scams and Deceptive Sales</h3>
   <p>Text, spoken descriptions and images you submit through "Is this OK?" are sent to the AI service for assessment, but are not stored on our server.</p>
 
+  <h3>1-8. Family Watch</h3>
+  <p>Family Watch connects you (as the adult child) with "Tayori-san", an app on your parent's smartphone, so that you can receive notices from your parent and send them messages. A connection is made only when your parent enters a six-digit code or scans a QR code in Tayori-san. Only if you connect do we store the following on our server.</p>
+  <table>
+    <tr><th>Type of Information</th><th>Purpose</th></tr>
+    <tr><td>The connection code and the names you use for each other</td><td>Creating the connection. The code expires after 10 minutes and is deleted</td></tr>
+    <tr><td>The connection (the names you use for each other, the items your parent has agreed to share, and the order in which family members are notified)</td><td>Delivering notices only within the scope your parent has chosen, to the people they have chosen</td></tr>
+    <tr><td>Notices and messages between family members ("I need help", caution notices, messages, read status)</td><td>Delivering notices and messages and showing them on screen</td></tr>
+    <tr><td>When your parent last used Tayori-san, how they are feeling that day ("good", "okay", "tired"), when they will be away, and the time of the daily notice</td><td>Used for "Today" and the daily notice, only if your parent has agreed to share them</td></tr>
+    <tr><td>Notification address (device token)</td><td>Delivering notices (see 1-3)</td></tr>
+  </table>
+  <p>The content of your parent's conversations with Tayori-san is never sent to you and is not stored on our server. Your parent decides in Tayori-san what to share. Either side can end the connection at any time; when a connection ends, its notices and messages are also deleted.</p>
+
   <h2>2. Where Data Is Stored</h2>
   <p>Your conversation history, profile, tasks, and receipt records (date, store name, amounts, etc.) together with their photos are <strong>stored on your device.</strong> When the AI prepares a response or reads a receipt, the necessary parts are sent to the AI service through our server, but they are not stored on our server.</p>
-  <p>Our server stores only your anonymous device identifier, Conversation Memory (see 1-4), Feedback on Answers (see 1-5), My Board (see 1-6), usage data, and subscription status. Images of business cards, documents, or items you want to sell are sent to the AI services to be read, but are not stored on our server. These are stored in <strong>a database located in Singapore (Neon PostgreSQL)</strong>. Data is keyed to an anonymous device identifier; we do not identify individuals by name or email address.</p>
+  <p>Our server stores only your anonymous device identifier, Conversation Memory (see 1-4), Feedback on Answers (see 1-5), My Board (see 1-6), Family Watch information (see 1-8), usage data, and subscription status. Images of business cards, documents, or items you want to sell are sent to the AI services to be read, but are not stored on our server. These are stored in <strong>a database located in Singapore (Neon PostgreSQL)</strong>. Data is keyed to an anonymous device identifier; we do not identify individuals by name or email address.</p>
   <div class="highlight">
     By using the App, you consent to your data being stored and transferred outside your country of residence (to Singapore).
   </div>
@@ -252,11 +279,12 @@
     <tr><td>Anthropic, PBC (Claude API)</td><td>Generating AI responses, translation, image analysis, web search (including reading business cards and receipts, identifying items and researching prices, looking up release dates, researching My Board items, and checking for scams)</td><td>Conversation content, profile, Conversation Memory, submitted images, board designs</td></tr>
     <tr><td>Google LLC (Cloud Vision API)</td><td>Finding clues about items, landmarks and text in photos (identifying items and landmarks, marketplace listing helper)</td><td>Submitted images</td></tr>
     <tr><td>OpenAI, L.L.C.</td><td>Transcribing audio for meeting minutes</td><td>Audio captured during recording (segments of about 50 seconds)</td></tr>
-    <tr><td>Neon, Inc.</td><td>Database hosting</td><td>Anonymous device identifier, Conversation Memory, usage data, subscription status</td></tr>
+    <tr><td>Neon, Inc.</td><td>Database hosting</td><td>Anonymous device identifier, Conversation Memory, Family Watch information, usage data, subscription status</td></tr>
     <tr><td>Render Services, Inc.</td><td>Running the API server</td><td>Request data in transit</td></tr>
     <tr><td>RevenueCat, Inc.</td><td>Managing subscription state</td><td>Anonymous device identifier, purchase information</td></tr>
     <tr><td>Apple Inc.</td><td>Payment processing, delivering push notifications (iPhone version)</td><td>Information required for App Store billing (we never receive payment details), notification address and notification text</td></tr>
     <tr><td>Google LLC (Google Play, speech recognition)</td><td>Distributing the Android version; recognizing voice input on Android</td><td>Information required to distribute the App; voice input audio (when the device's speech recognition uses Google's service)</td></tr>
+    <tr><td>Google LLC (Firebase Cloud Messaging)</td><td>Delivering Family Watch notices (Android version)</td><td>Notification address and notification text</td></tr>
     <tr><td>Open-Meteo</td><td>Weather information</td><td>Approximate location</td></tr>
     <tr><td>OpenStreetMap Foundation (Nominatim)</td><td>Looking up place names from location</td><td>Latitude and longitude</td></tr>
     <tr><td>Cloudflare, Inc.</td><td>Receiving contact-form messages and preventing abuse</td><td>Form contents, IP address</td></tr>
@@ -272,6 +300,7 @@
     <li>With your explicit consent</li>
     <li>When required by law</li>
     <li>Transmission to the services necessary to operate the App (see Section 3)</li>
+    <li>Delivering notices and messages to family members you have connected with through Family Watch (see 1-8)</li>
   </ul>
   <p>We do not use collected information for advertising, and we do not sell it.</p>
 
@@ -284,6 +313,7 @@
     <tr><td>Feedback on Answers (see 1-5)</td><td>90 days</td></tr>
     <tr><td>My Board values and summaries (see 1-6)</td><td>400 days (deleted immediately when you delete the board)</td></tr>
     <tr><td>My Board events (see 1-6)</td><td>60 days after the event date (deleted immediately when you delete the board)</td></tr>
+    <tr><td>Notices and messages between family members (see 1-8)</td><td>90 days (deleted immediately when the connection ends)</td></tr>
   </table>
   <p>Our server logs do not record the content of your requests or the text of AI responses. If we end the service, we will delete all stored data.</p>
   <p>Because some data is stored on our server, <strong>deleting the App from your device does not immediately delete data held on the server.</strong></p>
