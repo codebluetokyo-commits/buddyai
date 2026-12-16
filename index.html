@@ -168,6 +168,19 @@ h2{font-family:var(--mincho);font-weight:500;font-size:clamp(25px,3.3vw,35px);li
 .price li{padding:11px 0 11px 26px;position:relative;font-size:14.5px;border-top:1px solid var(--line);color:rgba(242,241,246,.84)}
 .price li::before{content:"";position:absolute;left:2px;top:20px;width:7px;height:7px;border-radius:50%;background:var(--sky)}
 .free-note{margin-top:24px;font-size:13.5px;color:rgba(242,241,246,.58)}
+/* 料金：無料から始める3段の流れ（2026/12/16） */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:8px}
+@media(max-width:880px){.steps{grid-template-columns:1fr}}
+.step-card{border:1px solid var(--line);border-radius:16px;padding:30px 28px;position:relative;display:flex;flex-direction:column}
+.step-card.main{border-color:var(--sky);background:rgba(122,190,232,.07)}
+.step-no{font-family:var(--mono);font-size:11.5px;letter-spacing:.18em;color:var(--gold);margin-bottom:14px}
+.step-card h3{font-family:var(--mincho);font-size:21px;font-weight:500;line-height:1.5;color:var(--paper)}
+.step-card .step-amt{font-family:var(--mincho);font-size:40px;line-height:1.2;margin:14px 0 4px;color:var(--paper)}
+.step-card .step-amt span{font-size:15px;color:rgba(242,241,246,.7);font-family:var(--sans);margin-left:4px}
+.step-card.main .step-amt{color:var(--sky)}
+.step-card p{font-size:14.5px;line-height:1.85;color:rgba(242,241,246,.88);margin-top:10px}
+.step-card .tag{display:inline-block;font-size:12px;border:1px solid var(--line);border-radius:999px;padding:2px 12px;color:rgba(242,241,246,.8);margin-top:12px;align-self:flex-start}
+.price-note{margin-top:26px;font-size:14px;line-height:1.9;color:rgba(242,241,246,.8);max-width:46em}
 
 .faq details{border-bottom:1px solid var(--line-d);padding:22px 0}
 .faq summary{cursor:pointer;font-size:16px;font-weight:500;list-style:none;display:flex;justify-content:space-between;gap:20px;align-items:center}
@@ -361,18 +374,32 @@ footer{font-size:14px;color:rgba(242,241,246,.8)}
         <p class="sec-label">料金</p>
         <h2>まず無料で、試してください。</h2>
       </div>
-      <div class="price">
-        <p class="amt">¥980<span> / 月</span></p>
-        <ul>
-          <li>会話・翻訳・リサーチの1日の回数制限がなくなります</li>
-          <li>10人すべてを使えます</li>
-          <li>最初の1か月は無料</li>
-        </ul>
-        <p class="free-note">無料のままでも、毎日決まった回数はお使いいただけます。<br>解約はiPhoneの設定からいつでも。<br>Android版のプレミアムは準備中です。いまは無料プランの回数でお使いいただけます。<br><a href="https://kenkonworks.jp/tokushoho/" style="color:inherit">特定商取引法に基づく表記</a></p>
-        <div class="cta-row" style="margin-top:32px">
-          <a class="btn btn-p" href="https://apps.apple.com/jp/app/buddy-ai-navigator/id6777280305">iPhone版<small class="store">（App Store）</small></a>
-          <a class="btn btn-p" href="https://play.google.com/store/apps/details?id=jp.kenkonworks.buddyai">Android版<small class="store">（Google Play）</small></a>
+      <div class="steps">
+        <div class="step-card main">
+          <div class="step-no">STEP 1</div>
+          <h3>まずは、無料で</h3>
+          <p class="step-amt">¥0</p>
+          <p>登録もいりません。入れたその日から、毎日決まった回数まで使えます。</p>
+          <p style="font-size:13.5px;color:rgba(242,241,246,.72)">1日あたり：会話5回・翻訳15回・写真の読み取り3回・レシート5枚・リサーチ3回・議事録1回・学習コーチ1回</p>
         </div>
+        <div class="step-card">
+          <div class="step-no">STEP 2</div>
+          <h3>もっと使いたくなったら、<br>1か月の無料お試し</h3>
+          <p class="step-amt">¥0<span>/ 最初の1か月</span></p>
+          <p>回数を気にせず、すべての機能を1か月お試しいただけます。</p>
+          <span class="tag">iPhone版</span>
+        </div>
+        <div class="step-card">
+          <div class="step-no">STEP 3</div>
+          <h3>納得できたら、<br>プレミアムに</h3>
+          <p class="step-amt">¥980<span>/ 月</span></p>
+          <p>会話・翻訳・リサーチの1日の回数制限がなくなり、10人すべてを使えます。解約はいつでもできます。</p>
+        </div>
+      </div>
+      <p class="price-note">1か月のお試しが終わると、月980円に自動で切りかわります。お試しが終わる24時間前までに解約すれば、料金はかかりません。解約はiPhoneの「設定」からいつでもできます。<br>Android版のプレミアムは準備中です。いまは無料プランの回数でお使いいただけます。<br><a href="https://kenkonworks.jp/tokushoho/" style="color:inherit">特定商取引法に基づく表記</a></p>
+      <div class="cta-row" style="margin-top:28px">
+        <a class="btn btn-p" href="https://apps.apple.com/jp/app/buddy-ai-navigator/id6777280305">iPhone版<small class="store">（App Store）</small></a>
+        <a class="btn btn-p" href="https://play.google.com/store/apps/details?id=jp.kenkonworks.buddyai">Android版<small class="store">（Google Play）</small></a>
       </div>
     </div>
   </section>
